@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "@faker-js/faker": "^10.6.0",
+    "faker": "^5.5.3",
+    "mysql2": "^3.27.0"
+  },
+  "name": "creatingtableuser",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
