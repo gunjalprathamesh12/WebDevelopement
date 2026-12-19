@@ -11,3 +11,5 @@ for templeting we also installed ejs ------npm i ejs
 Here we have. We are using multiple routes like home route, user route, home route will show number of total. Number of users in a database whereas user route will show like display all of the record of the. Users which are into our. Delta database user table. 
 
 
+
+3rd route is edit route to edit data

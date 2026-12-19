@@ -21,6 +21,7 @@ const connection = mysql.createConnection({
   allowPublicKeyRetrieval: true,
 });
 
+// Home route
 app.get("/", (req, res) => {
   let q = "SELECT COUNT(*) AS total FROM user";
 
@@ -29,9 +30,8 @@ app.get("/", (req, res) => {
       console.error(err);
       return res.status(500).send("Database error");
     }
-    let count = results[0].total;
 
-    console.log(results);
+    let count = results[0].total;
 
     res.render("home", {
       total: count,
@@ -39,12 +39,9 @@ app.get("/", (req, res) => {
   });
 });
 
-//user route to dislay uer data
-
-// User route to display all users
-
+// Display all users
 app.get("/users", (req, res) => {
-  let q = "SELECT * FROM user";
+  let q = "SELECT id, username, email FROM user";
 
   connection.query(q, (err, results) => {
     if (err) {
@@ -52,13 +49,23 @@ app.get("/users", (req, res) => {
       return res.status(500).send("Database error");
     }
 
-    console.log(results);
-
     res.render("users", {
       results,
     });
   });
 });
+
+// Edit user route
+app.get("/user/:id/edit", (req, res) => {
+  let { id } = req.params;
+  let q=`SELECT * FROM user WHERE id = ${id}`;
+
+  res.render("editform", {
+    id,
+  });
+});
+
+// Server
 app.listen(port, () => {
   console.log(`Server is running on http://localhost:${port}`);
 });
