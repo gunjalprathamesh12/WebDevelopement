@@ -1,1 +1,13 @@
 here we are going to create routes for showing data list of user and more
+
+because of express.js we can create local host servers for our webs
+
+
+1 installed express here --- npm i express
+2 npm add uuid
+
+
+for templeting we also installed ejs ------npm i ejs
+Here we have. We are using multiple routes like home route, user route, home route will show number of total. Number of users in a database whereas user route will show like display all of the record of the. Users which are into our. Delta database user table. 
+
+

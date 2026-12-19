@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Users List</h1>
+    <table border="1">
+      <tr>
+        <th>sr no</th>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Email</th>
+      </tr>
+      <tr>
+       
+<%for(result of results){%>
+    <tr>
+        <td><%= results.indexOf(result) + 1 %></td>
+        <td><%= result.id %></td>
+        <td><%= result.username %></td>
+        <td><%= result.email %></td>
+    </tr>
+<%}%>
+      </tr>
+    </table>
+  </body>
+</html>
